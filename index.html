@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>RutaFácil - Panel de Administración</title>
+    <meta
+      name="description"
+      content="Sistema de monitoreo en vivo, gestión de rutas, control de unidades, reportes operativos y alertas para el transporte urbano de Tuxpan, Veracruz."
+    />
+    <meta property="og:title" content="RutaFácil - Panel de Administración" />
+    <meta
+      property="og:description"
+      content="Sistema de monitoreo en vivo, gestión de rutas, control de unidades, reportes operativos y alertas para el transporte urbano de Tuxpan, Veracruz."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles/app.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <div id="mobile-backdrop" class="mobile-backdrop hidden" aria-hidden="true"></div>
+
+      <!-- Barra lateral fija -->
+      <aside id="sidebar" class="sidebar" aria-label="Navegación principal">
+        <div class="sidebar-brand">
+          <div class="sidebar-brand-left">
+            <img
+              src="./assets/images/rutafacil_logo.jpg"
+              alt="RutaFácil Logo"
+              class="brand-logo"
+              referrerpolicy="no-referrer"
+            />
+            <span class="brand-title">RutaFácil</span>
+          </div>
+          <button
+            id="btn-close-mobile"
+            class="btn-icon-ghost mobile-only"
+            type="button"
+            aria-label="Cerrar menú"
+          >
+            <svg viewBox="0 0 24 24" class="icon-svg" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M18 6L6 18M6 6l12 12" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </button>
+        </div>
+
+        <nav id="sidebar-nav" class="sidebar-nav"></nav>
+
+        <div class="sidebar-footer">
+          <div class="sidebar-footer-title">Red Urbana Tuxpan</div>
+          <div class="sidebar-footer-sub">Centro de Despacho Operativo</div>
+        </div>
+      </aside>
+
+      <!-- Contenedor principal -->
+      <div class="main-column">
+        <header class="topbar">
+          <div class="topbar-search-wrap" id="search-container">
+            <button
+              id="btn-open-mobile"
+              class="btn-menu mobile-only"
+              type="button"
+              aria-label="Abrir menú de navegación"
+            >
+              <svg viewBox="0 0 24 24" class="icon-svg" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M4 6h16M4 12h16M4 18h16" stroke-linecap="round" />
+              </svg>
+            </button>
+
+            <div class="search-input-box">
+              <svg viewBox="0 0 24 24" class="search-icon" fill="none" stroke="currentColor" stroke-width="2">
+                <circle cx="11" cy="11" r="7" />
+                <path d="M20 20l-3.5-3.5" stroke-linecap="round" />
+              </svg>
+              <input
+                id="global-search-input"
+                type="search"
+                class="search-input"
+                aria-label="Buscador rápido"
+                placeholder="Buscar unidad, ruta o operador... (Ctrl+K)"
+              />
+              <div id="search-dropdown" class="search-dropdown hidden"></div>
+            </div>
+          </div>
+
+          <div class="topbar-actions">
+            <button id="btn-header-new-route" class="btn-primary-header" type="button">
+              <svg viewBox="0 0 24 24" class="icon-svg" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M12 5v14M5 12h14" stroke-linecap="round" />
+              </svg>
+              <span>Nueva Ruta</span>
+            </button>
+
+            <div class="user-profile">
+              <div class="user-meta">
+                <div class="user-role">Despachador</div>
+                <div class="user-loc">Tuxpan Centro</div>
+              </div>
+              <div class="user-avatar" aria-hidden="true">
+                <svg viewBox="0 0 24 24" class="icon-svg-sm" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M20 21a8 8 0 0 0-16 0" stroke-linecap="round" />
+                  <circle cx="12" cy="8" r="4" />
+                </svg>
+              </div>
+            </div>
+          </div>
+        </header>
+
+        <main id="view-root" class="main-viewport"></main>
+      </div>
+    </div>
+
+    <!-- Contenedor de modales -->
+    <div id="modal-root"></div>
+
+    <!-- Notificación Toast -->
+    <div id="toast-banner" class="toast-banner hidden" role="status" aria-live="polite">
+      <svg viewBox="0 0 24 24" class="toast-icon" fill="none" stroke="currentColor" stroke-width="2">
+        <circle cx="12" cy="12" r="10" />
+        <path d="M12 16v-4M12 8h.01" stroke-linecap="round" />
+      </svg>
+      <span id="toast-message"></span>
+    </div>
+
+    <script type="module" src="./js/app.js"></script>
+  </body>
+</html>

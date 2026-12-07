@@ -1,0 +1,267 @@
+{
+  "resolvedTodayBase": 14,
+  "units": [
+    {
+      "id": "U-312",
+      "economicNumber": "312",
+      "plate": "A-482-VER",
+      "operator": "Carlos Méndez Cruz",
+      "shift": "Turno Matutino",
+      "routeName": "Ruta 04 · Centro - Playa",
+      "corridor": "Blvd. Jesús Reyes Heroles",
+      "speedKmh": 0,
+      "lastGps": "Hace 12 seg",
+      "status": "alerta",
+      "passengers": 28,
+      "mapPosition": { "x": 28, "y": 65 }
+    },
+    {
+      "id": "U-208",
+      "economicNumber": "208",
+      "plate": "A-195-VER",
+      "operator": "María Elena Morales",
+      "shift": "Turno Matutino",
+      "routeName": "Ruta 02 · Blvd. Heroles",
+      "corridor": "Puente Tuxpan",
+      "speedKmh": 14,
+      "lastGps": "Hace 38 seg",
+      "status": "con-retraso",
+      "delayMinutes": 8,
+      "passengers": 34,
+      "mapPosition": { "x": 64, "y": 32 }
+    },
+    {
+      "id": "U-104",
+      "economicNumber": "104",
+      "plate": "A-074-VER",
+      "operator": "Jorge Luis Hernández",
+      "shift": "Turno Matutino",
+      "routeName": "Ruta 01 · Barra Norte",
+      "corridor": "Blvd. Jesús Reyes Heroles",
+      "speedKmh": 42,
+      "lastGps": "Hace 12 seg",
+      "status": "en-ruta",
+      "passengers": 22,
+      "mapPosition": { "x": 46, "y": 46 }
+    },
+    {
+      "id": "U-415",
+      "economicNumber": "415",
+      "plate": "A-619-VER",
+      "operator": "Roberto Sánchez Díaz",
+      "shift": "Turno Matutino",
+      "routeName": "Ruta 06 · Santiago",
+      "corridor": "Av. Independencia",
+      "speedKmh": 51,
+      "lastGps": "Hace 8 seg",
+      "status": "en-ruta",
+      "passengers": 19,
+      "mapPosition": { "x": 26, "y": 24 }
+    },
+    {
+      "id": "U-119",
+      "economicNumber": "119",
+      "plate": "A-302-VER",
+      "operator": "Ana Patricia Gómez",
+      "shift": "Turno Matutino",
+      "routeName": "Ruta 02 · Tampamachoco",
+      "corridor": "Último punto: Zona Portuaria",
+      "speedKmh": null,
+      "lastGps": "Hace 18 min",
+      "status": "sin-gps",
+      "passengers": 16,
+      "mapPosition": { "x": 75, "y": 58 }
+    },
+    {
+      "id": "U-109",
+      "economicNumber": "109",
+      "plate": "A-511-VER",
+      "operator": "Miguel Ángel Torres",
+      "shift": "Sin turno activo",
+      "routeName": "Taller Central Tuxpan",
+      "corridor": "Mantenimiento de frenos",
+      "speedKmh": 0,
+      "lastGps": "Hace 2 hrs",
+      "status": "en-taller",
+      "passengers": 0,
+      "mapPosition": { "x": 38, "y": 74 }
+    }
+  ],
+  "routes": [
+    {
+      "id": "r-01",
+      "shortcutIndex": 1,
+      "name": "Ruta 01 Centro - Barra Norte",
+      "endpoints": "Terminal Centro → Playa Barra Norte",
+      "status": "normal",
+      "activeUnits": 8,
+      "intervalMinutes": 6,
+      "svgPath": "M 90 380 Q 240 330 390 270 T 680 180"
+    },
+    {
+      "id": "r-02",
+      "shortcutIndex": 2,
+      "name": "Ruta 02 Blvd. Heroles",
+      "endpoints": "Blvd. Reyes Heroles → Puente Tuxpan",
+      "status": "normal",
+      "activeUnits": 6,
+      "intervalMinutes": 8,
+      "svgPath": "M 110 310 Q 280 280 430 250 T 690 240"
+    },
+    {
+      "id": "r-04",
+      "shortcutIndex": 3,
+      "name": "Ruta 04 Centro - Tuxpan",
+      "endpoints": "Mercado Municipal → Col. Alto Lucero",
+      "status": "desvio",
+      "activeUnits": 5,
+      "intervalMinutes": 10,
+      "detourNote": "Obra vial en Av. Juárez",
+      "svgPath": "M 200 400 Q 340 320 460 240 T 590 130"
+    },
+    {
+      "id": "r-06",
+      "shortcutIndex": 4,
+      "name": "Ruta 06 Santiago",
+      "endpoints": "Centro → Santiago de la Peña",
+      "status": "normal",
+      "activeUnits": 4,
+      "intervalMinutes": 12,
+      "svgPath": "M 160 140 Q 320 210 430 290 T 610 430"
+    }
+  ],
+  "alerts": [
+    {
+      "id": "al-1",
+      "unitId": "U-312",
+      "routeLabel": "Ruta 04 Centro - Playa",
+      "category": "criticas",
+      "badgeLabel": "CRÍTICA",
+      "title": "U-312 Cierre vial en Blvd. Jesús Reyes Heroles",
+      "description": "Bloqueo total a la altura de Plaza Cristal por maniobras de obra pública. Unidad detenida hace 11 min con 28 pasajeros a bordo.",
+      "operator": "Op. Carlos Méndez",
+      "speedLabel": "0 km/h",
+      "timeAgo": "Hace 2 min",
+      "locationLabel": "Blvd. Jesús Reyes Heroles",
+      "unread": true
+    },
+    {
+      "id": "al-2",
+      "unitId": "U-208",
+      "routeLabel": "Ruta 02 Barra Norte",
+      "category": "retrasos",
+      "badgeLabel": "RETRASO +9 MIN",
+      "title": "U-208 Tráfico denso en Puente Tuxpan",
+      "description": "Congestionamiento severo en dirección norte-sur sobre Puente Tuxpan. Se recomienda ajustar intervalo de la unidad siguiente.",
+      "operator": "Op. María Elena Morales",
+      "speedLabel": "14 km/h",
+      "timeAgo": "Hace 6 min",
+      "locationLabel": "Puente Tuxpan",
+      "unread": true
+    },
+    {
+      "id": "al-3",
+      "unitId": "U-104",
+      "routeLabel": "Ruta 01 Jardines",
+      "category": "desvios",
+      "badgeLabel": "DESVÍO ACTIVO",
+      "title": "U-104 Desvío autorizado por Av. Benito Juárez",
+      "description": "Unidad tomando calle Garizurieta por reparación de drenaje. Tiempo estimado adicional: +4 min.",
+      "operator": "Op. Roberto Silva",
+      "speedLabel": "28 km/h",
+      "timeAgo": "Hace 14 min",
+      "locationLabel": "Av. Benito Juárez",
+      "unread": false
+    },
+    {
+      "id": "al-4",
+      "unitId": "U-119",
+      "routeLabel": "Ruta 02 Tampamachoco",
+      "category": "criticas",
+      "badgeLabel": "SIN SEÑAL GPS",
+      "title": "U-119 Pérdida de telemetría en Zona Portuaria",
+      "description": "Último paquete GPS recibido hace 18 minutos en acceso a Zona Portuaria. Se requiere verificación por radio con operadora.",
+      "operator": "Op. Ana Patricia Gómez",
+      "speedLabel": "-- km/h",
+      "timeAgo": "Hace 18 min",
+      "locationLabel": "Zona Portuaria",
+      "unread": true
+    },
+    {
+      "id": "al-5",
+      "unitId": "U-415",
+      "routeLabel": "Ruta 06 Santiago",
+      "category": "retrasos",
+      "badgeLabel": "RETRASO +6 MIN",
+      "title": "U-415 Demora en cruce Santiago de la Peña",
+      "description": "Carga de pasaje superior al promedio en parada Mercado Municipal. Velocidad recuperándose en Av. Independencia.",
+      "operator": "Op. Roberto Sánchez",
+      "speedLabel": "24 km/h",
+      "timeAgo": "Hace 24 min",
+      "locationLabel": "Av. Independencia",
+      "unread": false
+    }
+  ],
+  "reports": {
+    "today": {
+      "punctualityLabel": "92.8%",
+      "punctualityPct": 92.8,
+      "punctualityDelta": "+2.4%",
+      "passengersLabel": "2,740",
+      "passengersGoal": "Meta 2.6k",
+      "passengersDailyAvg": "Corte operativo a las 14:30 hrs",
+      "avgDelayLabel": "3.6 min",
+      "avgDelayDelta": "-0.9 min",
+      "resolvedRateLabel": "98%",
+      "resolvedRatePct": 98,
+      "resolvedFraction": "14 / 15",
+      "routes": [
+        { "code": "R-01", "name": "Ruta 01 — Centro / Barra Norte", "corridor": "Blvd. Jesús Reyes Heroles", "units": 12, "passengers": 790, "avgDelayMin": 2.3, "punctualityPct": 95.6, "statusLabel": "Óptimo" },
+        { "code": "R-02", "name": "Ruta 02 — Santiago de la Peña", "corridor": "Puente Tuxpan – Zona Sur", "units": 9, "passengers": 610, "avgDelayMin": 3.1, "punctualityPct": 93.4, "statusLabel": "Óptimo" },
+        { "code": "R-03", "name": "Ruta 03 — Alto Lucero / Zapata", "corridor": "Av. Cuauhtémoc – Libramiento", "units": 8, "passengers": 495, "avgDelayMin": 5.4, "punctualityPct": 88.9, "statusLabel": "Revisar" },
+        { "code": "R-04", "name": "Ruta 04 — Playa Azul / Cobos", "corridor": "Carretera a Tamiahua", "units": 7, "passengers": 430, "avgDelayMin": 3.2, "punctualityPct": 92.5, "statusLabel": "Óptimo" },
+        { "code": "R-05", "name": "Ruta 05 — Jardines / Terminal", "corridor": "Av. Benito Juárez", "units": 6, "passengers": 415, "avgDelayMin": 4.1, "punctualityPct": 90.2, "statusLabel": "Óptimo" }
+      ]
+    },
+    "7d": {
+      "punctualityLabel": "91.4%",
+      "punctualityPct": 91.4,
+      "punctualityDelta": "+1.8%",
+      "passengersLabel": "18,420",
+      "passengersGoal": "Meta 18k",
+      "passengersDailyAvg": "Promedio 2,631 usuarios / día",
+      "avgDelayLabel": "4.2 min",
+      "avgDelayDelta": "-0.6 min",
+      "resolvedRateLabel": "96%",
+      "resolvedRatePct": 96,
+      "resolvedFraction": "48 / 50",
+      "routes": [
+        { "code": "R-01", "name": "Ruta 01 — Centro / Barra Norte", "corridor": "Blvd. Jesús Reyes Heroles", "units": 12, "passengers": 5240, "avgDelayMin": 2.8, "punctualityPct": 94.8, "statusLabel": "Óptimo" },
+        { "code": "R-02", "name": "Ruta 02 — Santiago de la Peña", "corridor": "Puente Tuxpan – Zona Sur", "units": 9, "passengers": 3890, "avgDelayMin": 3.5, "punctualityPct": 92.1, "statusLabel": "Óptimo" },
+        { "code": "R-03", "name": "Ruta 03 — Alto Lucero / Zapata", "corridor": "Av. Cuauhtémoc – Libramiento", "units": 8, "passengers": 3410, "avgDelayMin": 6.1, "punctualityPct": 87.5, "statusLabel": "Revisar" },
+        { "code": "R-04", "name": "Ruta 04 — Playa Azul / Cobos", "corridor": "Carretera a Tamiahua", "units": 7, "passengers": 2980, "avgDelayMin": 3.9, "punctualityPct": 91.0, "statusLabel": "Óptimo" },
+        { "code": "R-05", "name": "Ruta 05 — Jardines / Terminal", "corridor": "Av. Benito Juárez", "units": 6, "passengers": 2900, "avgDelayMin": 4.7, "punctualityPct": 88.9, "statusLabel": "Ajuste" }
+      ]
+    },
+    "month": {
+      "punctualityLabel": "90.6%",
+      "punctualityPct": 90.6,
+      "punctualityDelta": "+1.1%",
+      "passengersLabel": "74,180",
+      "passengersGoal": "Meta 72k",
+      "passengersDailyAvg": "Promedio 2,472 usuarios / día",
+      "avgDelayLabel": "4.5 min",
+      "avgDelayDelta": "-0.3 min",
+      "resolvedRateLabel": "94%",
+      "resolvedRatePct": 94,
+      "resolvedFraction": "188 / 200",
+      "routes": [
+        { "code": "R-01", "name": "Ruta 01 — Centro / Barra Norte", "corridor": "Blvd. Jesús Reyes Heroles", "units": 12, "passengers": 21340, "avgDelayMin": 3.1, "punctualityPct": 93.9, "statusLabel": "Óptimo" },
+        { "code": "R-02", "name": "Ruta 02 — Santiago de la Peña", "corridor": "Puente Tuxpan – Zona Sur", "units": 9, "passengers": 15820, "avgDelayMin": 3.8, "punctualityPct": 91.4, "statusLabel": "Óptimo" },
+        { "code": "R-03", "name": "Ruta 03 — Alto Lucero / Zapata", "corridor": "Av. Cuauhtémoc – Libramiento", "units": 8, "passengers": 13690, "avgDelayMin": 6.4, "punctualityPct": 86.2, "statusLabel": "Revisar" },
+        { "code": "R-04", "name": "Ruta 04 — Playa Azul / Cobos", "corridor": "Carretera a Tamiahua", "units": 7, "passengers": 11980, "avgDelayMin": 4.2, "punctualityPct": 90.5, "statusLabel": "Óptimo" },
+        { "code": "R-05", "name": "Ruta 05 — Jardines / Terminal", "corridor": "Av. Benito Juárez", "units": 6, "passengers": 11350, "avgDelayMin": 5.0, "punctualityPct": 88.1, "statusLabel": "Ajuste" }
+      ]
+    }
+  }
+}

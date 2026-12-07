@@ -1,0 +1,6 @@
+{
+  "name": "RutaFácil — Panel de Administración",
+  "description": "Sistema de monitoreo en vivo, gestión de rutas, control de unidades, reportes operativos y alertas para el transporte urbano de Tuxpan, Veracruz.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+
+<html lang="es"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_dashboard" name="shell-type"/><title>RutaFácil - Panel de Administración</title><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={darkMode:"class",theme:{extend:{"colors":{"surface-bright":"#f9f9f9","surface-container-low":"#f3f3f4","secondary-fixed":"#dce3f0","on-secondary-fixed-variant":"#404752","primary":"#0044a6","surface":"#f9f9f9","outline":"#737785","surface-container-highest":"#e2e2e2","tertiary":"#813100","on-tertiary":"#ffffff","error-container":"#ffdad6","on-surface-variant":"#434653","on-primary-fixed-variant":"#00409f","on-background":"#1a1c1c","secondary":"#585f6a","on-tertiary-fixed":"#351000","on-error":"#ffffff","surface-tint":"#1257ca","primary-fixed-dim":"#b1c5ff","on-secondary-container":"#5c636e","on-secondary-fixed":"#151c25","tertiary-fixed":"#ffdbcc","primary-container":"#1a5bce","surface-variant":"#e2e2e2","error":"#ba1a1a","inverse-primary":"#b1c5ff","on-primary":"#ffffff","tertiary-container":"#a84200","surface-container":"#eeeeee","surface-container-high":"#e8e8e8","tertiary-fixed-dim":"#ffb695","inverse-on-surface":"#f0f1f1","surface-container-lowest":"#ffffff","outline-variant":"#c3c6d6","secondary-fixed-dim":"#c0c7d4","on-primary-container":"#d4ddff","on-tertiary-fixed-variant":"#7b2e00","surface-dim":"#dadada","inverse-surface":"#2f3131","background":"#f9f9f9","on-secondary":"#ffffff","on-surface":"#1a1c1c","primary-fixed":"#dae2ff","on-primary-fixed":"#001847","on-error-container":"#93000a","on-tertiary-container":"#ffd6c5","secondary-container":"#d9e0ed"},"borderRadius":{"DEFAULT":"0.125rem","lg":"0.25rem","xl":"0.5rem","full":"0.75rem"},"spacing":{"space-xs":"0.25rem","space-xl":"2rem","space-md":"1rem","space-sm":"0.5rem","space-lg":"1.5rem","gutter":"1rem","margin":"1.5rem"},"fontFamily":{"label-sm":["Inter"],"body-md":["Inter"],"title-lg":["Inter"],"headline-lg":["Inter"],"headline-md":["Inter"],"headline-lg-mobile":["Inter"],"label-lg":["Inter"],"body-lg":["Inter"],"headline-sm":["Inter"],"title-md":["Inter"],"label-md":["Inter"]},"fontSize":{"label-sm":["11px",{"lineHeight":"16px","letterSpacing":"0.03em","fontWeight":"600"}],"body-md":["14px",{"lineHeight":"20px","fontWeight":"400"}],"title-lg":["18px",{"lineHeight":"26px","fontWeight":"600"}],"headline-lg":["32px",{"lineHeight":"40px","letterSpacing":"-0.02em","fontWeight":"700"}],"headline-md":["24px",{"lineHeight":"32px","letterSpacing":"-0.015em","fontWeight":"700"}],"headline-lg-mobile":["26px",{"lineHeight":"34px","letterSpacing":"-0.015em","fontWeight":"700"}],"label-lg":["14px",{"lineHeight":"20px","letterSpacing":"0.01em","fontWeight":"600"}],"body-lg":["16px",{"lineHeight":"24px","fontWeight":"400"}],"headline-sm":["20px",{"lineHeight":"28px","letterSpacing":"-0.01em","fontWeight":"600"}],"title-md":["16px",{"lineHeight":"24px","fontWeight":"600"}],"label-md":["12px",{"lineHeight":"16px","letterSpacing":"0.02em","fontWeight":"600"}]}}}};</script></head><body class="bg-surface font-body-md text-body-md text-on-surface"><aside aria-label="Navegación principal" class="fixed left-0 top-0 h-full w-64 bg-inverse-surface text-inverse-on-surface z-50 flex flex-col pt-space-lg pb-space-xl"><div class="px-margin mb-space-xl flex items-center gap-space-sm"><img alt="RutaFácil Logo" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAzPt8iQS32NherPvdkyPaea68NeU9R6eXFAMS7QaZQvWvJsTzzB6wxzqKwp5kgx3GbJ0B8NgyyYX7e8jYwXDfCkcYkSvSw_SZ8gYM5liOwNYIjJxhYPru4x-DzpQAuNCtuIrqdNLoTJLFKcOoQpSkMgIRR1YessizwEkQ0MqG_oSA_tx9Hu6EJDXVmjjzopp5u1FvQ_6OZuHI-LbM_HY6Do--ZjjDRpb0ByF_ftNAZ"/><span class="font-title-lg text-title-lg text-inverse-on-surface tracking-tight">RutaFácil</span></div><nav class="flex-1 px-space-md flex flex-col gap-space-xs" data-active-classes="bg-primary-container text-on-primary-container font-bold"><a class="flex items-center justify-between px-space-md py-space-sm rounded-xl text-inverse-on-surface hover:bg-primary-container hover:text-on-primary-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-primary-fixed transition-colors" data-path="monitoreo-en-vivo" href="#"><span class="flex items-center gap-space-sm font-label-lg text-label-lg"><span class="material-symbols-outlined text-[20px]">directions_bus</span>Monitoreo en Vivo</span><span class="font-label-sm text-label-sm opacity-80">[1]</span></a><a class="flex items-center justify-between px-space-md py-space-sm rounded-xl text-inverse-on-surface hover:bg-primary-container hover:text-on-primary-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-primary-fixed transition-colors" data-path="rutas" href="#"><span class="flex items-center gap-space-sm font-label-lg text-label-lg"><span class="material-symbols-outlined text-[20px]">route</span>Rutas</span><span class="font-label-sm text-label-sm opacity-80">[2]</span></a><a class="flex items-center justify-between px-space-md py-space-sm rounded-xl text-inverse-on-surface hover:bg-primary-container hover:text-on-primary-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-primary-fixed transition-colors" data-path="unidades" href="#"><span class="flex items-center gap-space-sm font-label-lg text-label-lg"><span class="material-symbols-outlined text-[20px]">commute</span>Unidades</span><span class="font-label-sm text-label-sm opacity-80">[3]</span></a><a class="flex items-center justify-between px-space-md py-space-sm rounded-xl text-inverse-on-surface hover:bg-primary-container hover:text-on-primary-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-primary-fixed transition-colors" data-path="reportes" href="#"><span class="flex items-center gap-space-sm font-label-lg text-label-lg"><span class="material-symbols-outlined text-[20px]">assessment</span>Reportes</span><span class="font-label-sm text-label-sm opacity-80">[4]</span></a><a class="flex items-center justify-between px-space-md py-space-sm rounded-xl text-inverse-on-surface hover:bg-primary-container hover:text-on-primary-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-primary-fixed transition-colors" data-path="alertas" href="#"><span class="flex items-center gap-space-sm font-label-lg text-label-lg"><span class="material-symbols-outlined text-[20px]">notifications_active</span>Alertas</span><span class="font-label-sm text-label-sm opacity-80">[5]</span></a></nav></aside><div class="pl-64"><header class="fixed top-0 left-64 right-0 h-16 bg-surface-container-lowest/90 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.04)] z-40 px-margin flex items-center justify-between gap-space-md"><div class="flex items-center gap-space-md flex-1 max-w-md"><div class="relative w-full"><span class="material-symbols-outlined text-on-surface-variant text-[20px] absolute left-3 top-1/2 -translate-y-1/2">search</span><input aria-label="Buscador rápido" class="w-full h-11 pl-10 pr-4 rounded-xl bg-surface-container-low text-on-surface font-body-md text-body-md placeholder:text-on-surface-variant focus-visible:outline focus-visible:outline-2 focus-visible:outline-primary-container" placeholder="Buscar unidad, ruta o operador... (Ctrl+K)" type="search"/></div></div><div class="flex items-center gap-space-md"><button class="h-11 px-space-md rounded-xl bg-primary-container text-on-primary-container hover:bg-primary hover:text-on-primary font-label-lg text-label-lg flex items-center gap-space-xs focus-visible:outline focus-visible:outline-2 focus-visible:outline-primary transition-colors" type="button"><span class="material-symbols-outlined text-[20px]">add</span>Nueva Ruta</button><div class="flex items-center gap-space-sm"><div class="text-right hidden sm:block"><div class="font-label-lg text-label-lg text-on-surface">Despachador</div><div class="font-label-sm text-label-sm text-on-surface-variant">Tuxpan Centro</div></div><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div></header><main class="relative pt-16 bg-surface w-full px-margin"><div class="flex flex-col w-full">
+<section class="flex flex-col lg:flex-row lg:items-end justify-between gap-space-lg pb-space-xl">
+<div class="flex flex-col gap-space-xs">
+<div class="flex items-center gap-space-sm">
+<span class="font-label-sm text-label-sm uppercase tracking-widest text-primary">04 // ANALÍTICA DE FLOTA</span>
+<span class="text-on-surface-variant font-label-sm text-label-sm">•</span>
+<span class="font-label-sm text-label-sm uppercase tracking-widest text-on-surface-variant">TUXPAN, VERACRUZ</span>
+</div>
+<h1 class="font-headline-lg text-headline-lg text-on-surface">Reportes Operativos</h1>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-2xl">
+        Consolidado de puntualidad, aforo de pasajeros y resolución de incidencias en tiempo real para la red de transporte urbano.
+      </p>
+</div>
+<div class="flex flex-wrap items-center gap-space-md">
+<div aria-label="Selector de rango de fechas" class="flex items-center bg-surface-container-low p-space-xs rounded-xl" role="group">
+<button class="range-btn h-10 px-space-md rounded-lg font-label-lg text-label-lg text-on-surface-variant hover:text-on-surface transition-colors focus-visible:outline focus-visible:outline-2 focus-visible:outline-primary" data-range="today" type="button">
+          Hoy
+        </button>
+<button aria-pressed="true" class="range-btn h-10 px-space-md rounded-lg font-label-lg text-label-lg bg-surface-container-lowest text-on-surface shadow-sm transition-colors focus-visible:outline focus-visible:outline-2 focus-visible:outline-primary" data-range="7d" type="button">
+          Últimos 7 días
+        </button>
+<button class="range-btn h-10 px-space-md rounded-lg font-label-lg text-label-lg text-on-surface-variant hover:text-on-surface transition-colors focus-visible:outline focus-visible:outline-2 focus-visible:outline-primary" data-range="month" type="button">
+          Mes actual
+        </button>
+</div>
+<button class="h-11 px-space-lg rounded-xl bg-primary-container text-on-primary hover:bg-primary font-label-lg text-label-lg flex items-center gap-space-sm shadow-sm transition-all focus-visible:outline focus-visible:outline-2 focus-visible:outline-primary" id="export-btn" type="button">
+<span class="material-symbols-outlined text-[20px]">download</span>
+<span>Exportar CSV / PDF</span>
+</button>
+</div>
+</section>
+<section aria-label="Indicadores clave de desempeño" class="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-4 gap-gutter pb-space-xl">
+<article class="bg-surface-container-lowest rounded-xl p-space-lg shadow-sm flex flex-col justify-between gap-space-md">
+<div class="flex items-start justify-between gap-space-sm">
+<span class="font-label-md text-label-md uppercase text-on-surface-variant">Puntualidad Semanal</span>
+<span class="w-9 h-9 rounded-lg bg-primary-fixed text-on-primary-fixed flex items-center justify-center">
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">schedule</span>
+</span>
+</div>
+<div class="flex items-baseline justify-between gap-space-sm">
+<span class="font-headline-lg text-headline-lg text-on-surface tabular-nums" id="kpi-puntualidad">91.4%</span>
+<span class="inline-flex items-center gap-space-xs px-space-sm py-space-xs rounded-full bg-primary-fixed text-on-primary-fixed font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[14px]">trending_up</span>
+          +1.8%
+        </span>
+</div>
+<div class="w-full h-2 bg-surface-container rounded-full overflow-hidden">
+<div class="h-full bg-primary-container rounded-full transition-all duration-500" style="width: 91.4%;"></div>
+</div>
+</article>
+<article class="bg-surface-container-lowest rounded-xl p-space-lg shadow-sm flex flex-col justify-between gap-space-md">
+<div class="flex items-start justify-between gap-space-sm">
+<span class="font-label-md text-label-md uppercase text-on-surface-variant">Pasajeros Transportados</span>
+<span class="w-9 h-9 rounded-lg bg-secondary-container text-on-secondary-fixed flex items-center justify-center">
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">groups</span>
+</span>
+</div>
+<div class="flex items-baseline justify-between gap-space-sm">
+<span class="font-headline-lg text-headline-lg text-on-surface tabular-nums" id="kpi-pasajeros">18,420</span>
+<span class="inline-flex items-center gap-space-xs px-space-sm py-space-xs rounded-full bg-secondary-container text-on-secondary-fixed font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[14px]">check_circle</span>
+          Meta 18k
+        </span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant tabular-nums">Promedio 2,631 usuarios / día</p>
+</article>
+<article class="bg-surface-container-lowest rounded-xl p-space-lg shadow-sm flex flex-col justify-between gap-space-md">
+<div class="flex items-start justify-between gap-space-sm">
+<span class="font-label-md text-label-md uppercase text-on-surface-variant">Tiempo Promedio de Retraso</span>
+<span class="w-9 h-9 rounded-lg bg-tertiary-fixed text-on-tertiary-fixed flex items-center justify-center">
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">hourglass_top</span>
+</span>
+</div>
+<div class="flex items-baseline justify-between gap-space-sm">
+<span class="font-headline-lg text-headline-lg text-on-surface tabular-nums" id="kpi-retraso">4.2 min</span>
+<span class="inline-flex items-center gap-space-xs px-space-sm py-space-xs rounded-full bg-tertiary-fixed text-on-tertiary-fixed font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[14px]">south_east</span>
+          -0.6 min
+        </span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant tabular-nums">Límite operativo: 5.0 min</p>
+</article>
+<article class="bg-surface-container-lowest rounded-xl p-space-lg shadow-sm flex flex-col justify-between gap-space-md">
+<div class="flex items-start justify-between gap-space-sm">
+<span class="font-label-md text-label-md uppercase text-on-surface-variant">Incidencias Resueltas</span>
+<span class="w-9 h-9 rounded-lg bg-primary-fixed text-on-primary-fixed flex items-center justify-center">
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">verified</span>
+</span>
+</div>
+<div class="flex items-baseline justify-between gap-space-sm">
+<span class="font-headline-lg text-headline-lg text-on-surface tabular-nums" id="kpi-incidencias">96%</span>
+<span class="inline-flex items-center gap-space-xs px-space-sm py-space-xs rounded-full bg-primary-fixed text-on-primary-fixed font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[14px]">task_alt</span>
+          48 / 50
+        </span>
+</div>
+<div class="w-full h-2 bg-surface-container rounded-full overflow-hidden">
+<div class="h-full bg-inverse-surface rounded-full transition-all duration-500" style="width: 96%;"></div>
+</div>
+</article>
+</section>
+<section class="grid grid-cols-1 xl:grid-cols-12 gap-space-lg pb-space-xl">
+<div class="xl:col-span-5 bg-surface-container-lowest rounded-xl p-space-lg shadow-sm flex flex-col justify-between gap-space-lg">
+<div class="flex items-start justify-between gap-space-md">
+<div>
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-primary">COMPARATIVA POR CORREDOR</span>
+<h2 class="font-headline-sm text-headline-sm text-on-surface">Puntualidad por Ruta</h2>
+</div>
+<div class="flex items-center gap-space-md">
+<span class="inline-flex items-center gap-space-xs font-label-sm text-label-sm text-on-surface">
+<span class="w-3 h-3 rounded-sm bg-primary-container inline-block"></span>
+            ≥ 90% Meta
+          </span>
+<span class="inline-flex items-center gap-space-xs font-label-sm text-label-sm text-on-surface">
+<span class="w-3 h-3 rounded-sm bg-inverse-surface inline-block"></span>
+            &lt; 90% Atención
+          </span>
+</div>
+</div>
+<div aria-label="Gráfica de barras comparativa de puntualidad por ruta en Tuxpan" class="flex flex-col gap-space-md" role="img">
+<div class="flex flex-col gap-space-xs">
+<div class="flex items-center justify-between font-label-md text-label-md text-on-surface">
+<span>Ruta 01 — Centro / Barra Norte</span>
+<span class="tabular-nums font-bold">94.8%</span>
+</div>
+<div class="w-full h-7 bg-surface-container-low rounded-lg overflow-hidden flex items-center">
+<div class="h-full bg-primary-container rounded-lg flex items-center justify-end pr-space-sm text-on-primary font-label-sm text-label-sm tabular-nums transition-all duration-500" style="width: 94.8%;">94.8%</div>
+</div>
+</div>
+<div class="flex flex-col gap-space-xs">
+<div class="flex items-center justify-between font-label-md text-label-md text-on-surface">
+<span>Ruta 02 — Santiago de la Peña</span>
+<span class="tabular-nums font-bold">92.1%</span>
+</div>
+<div class="w-full h-7 bg-surface-container-low rounded-lg overflow-hidden flex items-center">
+<div class="h-full bg-primary-container rounded-lg flex items-center justify-end pr-space-sm text-on-primary font-label-sm text-label-sm tabular-nums transition-all duration-500" style="width: 92.1%;">92.1%</div>
+</div>
+</div>
+<div class="flex flex-col gap-space-xs">
+<div class="flex items-center justify-between font-label-md text-label-md text-on-surface">
+<span>Ruta 03 — Alto Lucero / Zapata</span>
+<span class="tabular-nums font-bold">87.5%</span>
+</div>
+<div class="w-full h-7 bg-surface-container-low rounded-lg overflow-hidden flex items-center">
+<div class="h-full bg-inverse-surface rounded-lg flex items-center justify-end pr-space-sm text-inverse-on-surface font-label-sm text-label-sm tabular-nums transition-all duration-500" style="width: 87.5%;">87.5%</div>
+</div>
+</div>
+<div class="flex flex-col gap-space-xs">
+<div class="flex items-center justify-between font-label-md text-label-md text-on-surface">
+<span>Ruta 04 — Playa Azul / Cobos</span>
+<span class="tabular-nums font-bold">91.0%</span>
+</div>
+<div class="w-full h-7 bg-surface-container-low rounded-lg overflow-hidden flex items-center">
+<div class="h-full bg-primary-container rounded-lg flex items-center justify-end pr-space-sm text-on-primary font-label-sm text-label-sm tabular-nums transition-all duration-500" style="width: 91.0%;">91.0%</div>
+</div>
+</div>
+<div class="flex flex-col gap-space-xs">
+<div class="flex items-center justify-between font-label-md text-label-md text-on-surface">
+<span>Ruta 05 — Jardines / Terminal</span>
+<span class="tabular-nums font-bold">88.9%</span>
+</div>
+<div class="w-full h-7 bg-surface-container-low rounded-lg overflow-hidden flex items-center">
+<div class="h-full bg-inverse-surface rounded-lg flex items-center justify-end pr-space-sm text-inverse-on-surface font-label-sm text-label-sm tabular-nums transition-all duration-500" style="width: 88.9%;">88.9%</div>
+</div>
+</div>
+</div>
+<div class="bg-surface-container-low rounded-xl p-space-md flex items-center justify-between gap-space-md">
+<div class="flex items-center gap-space-sm">
+<span class="material-symbols-outlined text-primary text-[20px]">info</span>
+<span class="font-body-md text-body-md text-on-surface">Línea base operativa: <strong class="tabular-nums">90.0%</strong> de cumplimiento</span>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant tabular-nums">5 corredores activos</span>
+</div>
+</div>
+<div class="xl:col-span-7 bg-surface-container-lowest rounded-xl p-space-lg shadow-sm flex flex-col gap-space-lg">
+<div class="flex flex-col sm:flex-row sm:items-center justify-between gap-space-md">
+<div>
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-primary">DESGLOSE OPERATIVO</span>
+<h2 class="font-headline-sm text-headline-sm text-on-surface">Resumen de Desempeño por Ruta</h2>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant bg-surface-container-low px-space-md py-space-xs rounded-full tabular-nums">
+          Actualizado: Hoy 14:30 hrs
+        </span>
+</div>
+<div class="overflow-x-auto">
+<table class="w-full text-left border-collapse">
+<thead>
+<tr class="bg-surface-container-low text-on-surface">
+<th class="py-space-sm px-space-md rounded-l-lg font-label-md text-label-md uppercase" scope="col">Ruta</th>
+<th class="py-space-sm px-space-md font-label-md text-label-md uppercase" scope="col">Unidades</th>
+<th class="py-space-sm px-space-md font-label-md text-label-md uppercase" scope="col">Pasajeros</th>
+<th class="py-space-sm px-space-md font-label-md text-label-md uppercase" scope="col">Retraso Prom.</th>
+<th class="py-space-sm px-space-md font-label-md text-label-md uppercase" scope="col">Puntualidad</th>
+<th class="py-space-sm px-space-md rounded-r-lg font-label-md text-label-md uppercase" scope="col">Estado</th>
+</tr>
+</thead>
+<tbody class="font-body-md text-body-md text-on-surface">
+<tr class="hover:bg-surface-container-low transition-colors">
+<td class="py-space-md px-space-md font-label-lg text-label-lg">
+<div>R-01 Centro – Barra Norte</div>
+<div class="font-body-md text-body-md text-on-surface-variant">Blvd. Jesús Reyes Heroles</div>
+</td>
+<td class="py-space-md px-space-md tabular-nums">12</td>
+<td class="py-space-md px-space-md tabular-nums">5,240</td>
+<td class="py-space-md px-space-md tabular-nums">2.8 min</td>
+<td class="py-space-md px-space-md tabular-nums font-bold text-primary">94.8%</td>
+<td class="py-space-md px-space-md">
+<span class="inline-flex items-center gap-space-xs px-space-sm py-space-xs rounded-full bg-primary-fixed text-on-primary-fixed font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[14px]">check_circle</span>
+                  Óptimo
+                </span>
+</td>
+</tr>
+<tr class="hover:bg-surface-container-low transition-colors">
+<td class="py-space-md px-space-md font-label-lg text-label-lg">
+<div>R-02 Santiago de la Peña</div>
+<div class="font-body-md text-body-md text-on-surface-variant">Puente Tuxpan – Zona Sur</div>
+</td>
+<td class="py-space-md px-space-md tabular-nums">9</td>
+<td class="py-space-md px-space-md tabular-nums">3,890</td>
+<td class="py-space-md px-space-md tabular-nums">3.5 min</td>
+<td class="py-space-md px-space-md tabular-nums font-bold text-primary">92.1%</td>
+<td class="py-space-md px-space-md">
+<span class="inline-flex items-center gap-space-xs px-space-sm py-space-xs rounded-full bg-primary-fixed text-on-primary-fixed font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[14px]">check_circle</span>
+                  Óptimo
+                </span>
+</td>
+</tr>
+<tr class="hover:bg-surface-container-low transition-colors">
+<td class="py-space-md px-space-md font-label-lg text-label-lg">
+<div>R-03 Alto Lucero – Zapata</div>
+<div class="font-body-md text-body-md text-on-surface-variant">Av. Cuauhtémoc – Libramiento</div>
+</td>
+<td class="py-space-md px-space-md tabular-nums">8</td>
+<td class="py-space-md px-space-md tabular-nums">3,410</td>
+<td class="py-space-md px-space-md tabular-nums">6.1 min</td>
+<td class="py-space-md px-space-md tabular-nums font-bold text-on-surface">87.5%</td>
+<td class="py-space-md px-space-md">
+<span class="inline-flex items-center gap-space-xs px-space-sm py-space-xs rounded-full bg-tertiary-fixed text-on-tertiary-fixed font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[14px]">warning</span>
+                  Revisar
+                </span>
+</td>
+</tr>
+<tr class="hover:bg-surface-container-low transition-colors">
+<td class="py-space-md px-space-md font-label-lg text-label-lg">
+<div>R-04 Playa Azul – Cobos</div>
+<div class="font-body-md text-body-md text-on-surface-variant">Carretera a Tamiahua</div>
+</td>
+<td class="py-space-md px-space-md tabular-nums">7</td>
+<td class="py-space-md px-space-md tabular-nums">2,980</td>
+<td class="py-space-md px-space-md tabular-nums">3.9 min</td>
+<td class="py-space-md px-space-md tabular-nums font-bold text-primary">91.0%</td>
+<td class="py-space-md px-space-md">
+<span class="inline-flex items-center gap-space-xs px-space-sm py-space-xs rounded-full bg-primary-fixed text-on-primary-fixed font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[14px]">check_circle</span>
+                  Óptimo
+                </span>
+</td>
+</tr>
+<tr class="hover:bg-surface-container-low transition-colors">
+<td class="py-space-md px-space-md font-label-lg text-label-lg">
+<div>R-05 Jardines – Terminal</div>
+<div class="font-body-md text-body-md text-on-surface-variant">Av. Benito Juárez</div>
+</td>
+<td class="py-space-md px-space-md tabular-nums">6</td>
+<td class="py-space-md px-space-md tabular-nums">2,900</td>
+<td class="py-space-md px-space-md tabular-nums">4.7 min</td>
+<td class="py-space-md px-space-md tabular-nums font-bold text-on-surface">88.9%</td>
+<td class="py-space-md px-space-md">
+<span class="inline-flex items-center gap-space-xs px-space-sm py-space-xs rounded-full bg-secondary-container text-on-secondary-fixed font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[14px]">schedule</span>
+                  Ajuste
+                </span>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+</section>
+<script>
+    (function () {
+      const navLinks = document.querySelectorAll('aside nav a[data-path]');
+      navLinks.forEach((link) => {
+        const isReports = link.getAttribute('data-path') === 'reportes';
+        if (isReports) {
+          link.classList.add('bg-primary-container', 'text-on-primary', 'font-bold');
+          link.setAttribute('aria-current', 'page');
+        } else {
+          link.classList.remove('bg-primary-container', 'text-on-primary-container', 'font-bold');
+          link.removeAttribute('aria-current');
+        }
+      });
+
+      const rangeData = {
+        today: {
+          puntualidad: '92.8%',
+          pasajeros: '2,740',
+          retraso: '3.6 min',
+          incidencias: '98%'
+        },
+        '7d': {
+          puntualidad: '91.4%',
+          pasajeros: '18,420',
+          retraso: '4.2 min',
+          incidencias: '96%'
+        },
+        month: {
+          puntualidad: '90.6%',
+          pasajeros: '74,180',
+          retraso: '4.5 min',
+          incidencias: '94%'
+        }
+      };
+
+      const buttons = document.querySelectorAll('.range-btn');
+      buttons.forEach((btn) => {
+        btn.addEventListener('click', () => {
+          buttons.forEach((b) => {
+            b.classList.remove('bg-surface-container-lowest', 'text-on-surface', 'shadow-sm');
+            b.classList.add('text-on-surface-variant');
+            b.setAttribute('aria-pressed', 'false');
+          });
+          btn.classList.add('bg-surface-container-lowest', 'text-on-surface', 'shadow-sm');
+          btn.classList.remove('text-on-surface-variant');
+          btn.setAttribute('aria-pressed', 'true');
+
+          const key = btn.getAttribute('data-range');
+          const data = rangeData[key];
+          if (data) {
+            document.getElementById('kpi-puntualidad').textContent = data.puntualidad;
+            document.getElementById('kpi-pasajeros').textContent = data.pasajeros;
+            document.getElementById('kpi-retraso').textContent = data.retraso;
+            document.getElementById('kpi-incidencias').textContent = data.incidencias;
+          }
+        });
+      });
+
+      const exportBtn = document.getElementById('export-btn');
+      if (exportBtn) {
+        exportBtn.addEventListener('click', () => {
+          const originalText = exportBtn.querySelector('span:last-child').textContent;
+          exportBtn.querySelector('span:last-child').textContent = 'Generando reporte...';
+          exportBtn.disabled = true;
+          setTimeout(() => {
+            exportBtn.querySelector('span:last-child').textContent = originalText;
+            exportBtn.disabled = false;
+          }, 1200);
+        });
+      }
+    })();
+  </script>
+</div></main></div></body></html>
